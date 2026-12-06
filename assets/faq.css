@@ -1,0 +1,11 @@
+.faq-stack { display: grid; gap: .75rem; max-inline-size: 48rem; }
+.faq-entry { border: 1px solid var(--teal); border-radius: .5rem; }
+.faq-entry > summary { padding: .8rem 1rem; cursor: pointer; }
+.faq-entry > p { padding-inline: 1rem; margin-block-start: 0; }
+.faq-entry > summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.faq-skip {
+  position: absolute; inset-inline-start: 1rem; inset-block-start: 1rem;
+  transform: translateY(-200%); padding: .5rem; z-index: 1;
+  background: var(--gold); color: var(--navy);
+}
+.faq-skip:focus { transform: none; }
