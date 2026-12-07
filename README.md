@@ -4,6 +4,7 @@ Responsive website interfaces built with semantic HTML and a shared CSS styleshe
 
 - [Landing page](index.html)
 - [Dashboard demo](templates/dashboard.html)
+- [Searchable Arabic FAQ](components/faq-rtl.html), with native disclosures if JavaScript is disabled
 - [Development notes](docs/development.md)
 
 Open `index.html` in a browser, or run `python -m http.server 8000` from the repository root. The dashboard metrics are demonstration data.

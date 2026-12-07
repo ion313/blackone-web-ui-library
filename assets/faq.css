@@ -9,3 +9,27 @@
   background: var(--gold); color: var(--navy);
 }
 .faq-skip:focus { transform: none; }
+
+.faq-search {
+  display: grid;
+  gap: .375rem;
+  max-inline-size: 33rem;
+  margin-block: 1.5rem .5rem;
+}
+.faq-search[hidden], .faq-entry[hidden] { display: none; }
+.faq-search label { font-weight: 650; }
+.faq-search input {
+  min-block-size: 2.75rem;
+  inline-size: 100%;
+  border: 1px solid var(--teal);
+  border-radius: .5rem;
+  background: #1d3239;
+  padding: .45rem .75rem;
+  color: inherit;
+  font: inherit;
+}
+.faq-search input:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+#faq-status:empty { margin: 0; }
